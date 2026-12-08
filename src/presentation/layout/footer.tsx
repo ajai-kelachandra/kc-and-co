@@ -5,7 +5,7 @@ import { Container } from "@/presentation/components/ui/section";
 
 export function Footer() {
   return (
-    <footer className="mt-auto bg-white py-16">
+    <footer className="bg-white py-16">
       <Container>
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div>

@@ -28,7 +28,7 @@ export function Hero() {
   }, [contactOpen]);
 
   return (
-    <section className="relative flex min-h-[calc(100svh-5rem)] flex-col items-center overflow-hidden px-6 pt-5">
+    <section className="relative flex min-h-[calc(100svh-5rem)] flex-col items-center overflow-hidden px-6 pt-5 pb-0">
       <h1 aria-label="We build what moves you forward." className="relative z-[60] text-center text-[clamp(1.75rem,4.2vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.035em]">
         <motion.span
           aria-hidden="true"
@@ -78,7 +78,7 @@ export function Hero() {
         onClick={() => setContactOpen(true)}
       />
 
-      <div className="mt-10 w-full max-w-[44rem]">
+      <div className="mt-auto -mx-6 w-[calc(100%+3rem)] max-w-none md:mx-0 md:mt-10 md:w-full md:max-w-[44rem]">
         <Image
           src="/hero-center.webp"
           alt=""

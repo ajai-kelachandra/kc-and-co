@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { services } from "@/shared/config/site";
 import { Container, PageHeading } from "@/presentation/components/ui/section";
 
-export const metadata: Metadata = { title: "Services" };
+export const metadata: Metadata = {
+  title: "Services",
+  description: "Explore KC AND CO.'s web and digital products, software engineering, product design, mobile apps, and AI automation services.",
+};
 
 export default function Services() {
   return (

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { Body, Heading, PageHeading, Section } from "@/presentation/components/ui/section";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata: Metadata = {
+  title: "About",
+  description: "Learn about KC AND CO., an independent technology studio bringing thoughtful design and engineering together to create purposeful digital solutions.",
+};
 
 export default function About() {
   return (

@@ -3,7 +3,10 @@ import { site } from "@/shared/config/site";
 import { ContactForm } from "@/presentation/features/contact/contact-form";
 import { PageHeading, Section } from "@/presentation/components/ui/section";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Start a conversation with KC AND CO. about your digital product, software, design, or technology project.",
+};
 
 export default function Contact() {
   return (

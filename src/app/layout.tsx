@@ -16,8 +16,36 @@ const kedebideri = Kedebideri({
 });
 
 export const metadata: Metadata = {
-  title: site.name,
+  title: {
+    default: site.name,
+    template: `%s | ${site.name}`,
+  },
   description: site.description,
+  keywords: [
+    "KC AND CO.",
+    "independent technology studio",
+    "digital products",
+    "software engineering",
+    "product design",
+    "digital experiences",
+    "AI and automation",
+  ],
+  applicationName: site.name,
+  openGraph: {
+    title: site.name,
+    description: site.description,
+    siteName: site.name,
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: site.name,
+    description: site.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

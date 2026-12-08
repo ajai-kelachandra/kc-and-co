@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { ButtonLink, Heading, PageHeading, Section } from "@/presentation/components/ui/section";
 
-export const metadata: Metadata = { title: "Work" };
+export const metadata: Metadata = {
+  title: "Work",
+  description: "Explore KC AND CO.'s approach to digital projects, from understanding the challenge through design, engineering, and delivery.",
+};
 
 const parts = ["Project name", "Overview", "The challenge", "Our approach", "The outcome", "Technologies"];
 

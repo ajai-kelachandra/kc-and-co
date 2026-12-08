@@ -17,7 +17,7 @@ export function FloatingCard({ title, text, className, rotate, delay = 0, onClic
 
   return (
     <motion.div
-      className={`absolute z-10 hidden w-52 rounded-[1.75rem] bg-white p-6 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.18)] lg:block ${isConversationCard ? "cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black" : ""} ${className}`}
+      className={`absolute z-30 hidden w-52 rounded-[1.75rem] bg-white p-6 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.18)] lg:block ${isConversationCard ? "cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black" : ""} ${className}`}
       role={isConversationCard ? "button" : undefined}
       tabIndex={isConversationCard ? 0 : undefined}
       onClick={isConversationCard ? onClick : undefined}

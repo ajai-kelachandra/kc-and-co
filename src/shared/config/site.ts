@@ -1,6 +1,6 @@
 export const site = {
   name: "KC AND CO.",
-  tagline: "Ideas, engineered.",
+  tagline: "Ideas, Engineered.",
   description:
     "An independent technology studio creating thoughtful digital experiences.",
   email: "hello@yourdomain.com", // TODO: replace with the real address

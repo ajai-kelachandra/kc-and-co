@@ -11,7 +11,7 @@ export function Footer() {
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
             <div>
               <Image src="/logo.png" alt={site.name} width={1918} height={491} className="h-8 w-auto" />
-              <p className="mt-2 text-xs">{site.tagline}</p>
+              <p className="mt-2 text-xs font-medium">{site.tagline}</p>
               <p className="mt-4 max-w-xs text-xs leading-relaxed text-black/70">{site.description}</p>
             </div>
             <ul className="flex items-center gap-3" aria-label="Social media">
